@@ -1,1 +1,7 @@
-..
+[**What's new?**](../docs/changes.md)
+
+<hr>
+
+[**Chrome store**](https://chrome.google.com/webstore/detail/retrotxt/gkjkgilckngllkopkogcaiojfajanahn)
+
+[**Mozilla Add-ons**](https://addons.mozilla.org/en-US/firefox/addon/retrotxt/)
