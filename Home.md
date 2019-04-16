@@ -12,8 +12,6 @@ Installation on your browser in the [**Chrome store**](https://chrome.google.com
 
 ## Documentation
 
-- [Readme with installation instructions](../README.md)
-- [Common questions and trouble fixes](../docs/qa.md)
 - [Toolbar button and context menus](../docs/menus.md)
 - [Options](../docs/options.md)
 - [Similar tools and projects](../docs/other_projects.md)
