@@ -10,7 +10,7 @@ Here is where RetroTxt comes in. It converts legacy text into modern HTML for yo
 
 # Documentation
 
-- [README with installation instructions](../README.md)
+- [README with installation instructions](../blob/master/README.md)
 - [Limitations and known issues](limitations.md)
 - [FAQ - Common questions and fixes](qa.md)
 

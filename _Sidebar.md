@@ -4,7 +4,7 @@
 
 #### [**Mozilla Add-ons**](https://addons.mozilla.org/en-US/firefox/addon/retrotxt/)
 
-### [Readme](../README.md)
+### [Readme](../blob/master/README.md)
 
 ---
 
@@ -16,4 +16,4 @@
 
 ---
 
-### [Index](Home.md)
+### [Home](Home.md)
