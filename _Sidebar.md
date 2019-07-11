@@ -1,19 +1,19 @@
-### [What's new?](changes.md)
+### [What's new?](changes)
 
 #### [**Chrome store**](https://chrome.google.com/webstore/detail/retrotxt/gkjkgilckngllkopkogcaiojfajanahn)
 
 #### [**Mozilla Add-ons**](https://addons.mozilla.org/en-US/firefox/addon/retrotxt/)
 
-### [Readme](../blob/master/README.md)
+### [Readme](../blob/master/README)
 
 ---
 
-### [FAQ - Common questions](qa.md)
+### [FAQ - Common questions](qa)
 
-### [Technical](technical.md)
+### [Technical](technical)
 
-### [Source code](source_code.md)
+### [Source code](source_code)
 
 ---
 
-### [Home](Home.md)
+### [Home](Home)

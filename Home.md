@@ -11,23 +11,23 @@ Here is where RetroTxt comes in. It converts legacy text into modern HTML for yo
 # Documentation
 
 - [README with installation instructions](../blob/master/README.md)
-- [Limitations and known issues](limitations.md)
-- [FAQ - Common questions and fixes](qa.md)
+- [Limitations and known issues](limitations)
+- [FAQ - Common questions and fixes](qa)
 
-* [Options menu](options.md)
-* [Page and toolbar menus](menus.md)
+* [Options menu](options)
+* [Page and toolbar menus](menus)
 
-- [Similar tools and projects](other_projects.md)
-- [Source code and how to use it](source_code.md)
+- [Similar tools and projects](other_projects)
+- [Source code and how to use it](source_code)
 
 # Server side
 
-- [Configure NGINX to serve ASCII & ASCII art](nginx.md)
+- [Configure NGINX to serve ASCII & ASCII art](nginx)
 
 # Information
 
-- [Technical specifications on supported formats](technical.md)
-- [Version changes](changes.md)
+- [Technical specifications on supported formats](technical)
+- [Version changes](changes)
 
-* [Privacy policy](privacy.md)
+* [Privacy policy](privacy)
 * [License](https://choosealicense.com/licenses/lgpl-3.0/)
