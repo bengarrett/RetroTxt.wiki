@@ -11,7 +11,7 @@ These are known unfixable problems due to restrictions with the browser or opera
 
 <a id="bbs"></a>
 
-### BBS era ANSI
+## BBS era ANSI
 
 A lot of [Bulletin Board System](https://spectrum.ieee.org/tech-history/cyberspace/social-medias-dialup-ancestor-the-bulletin-board-system) era ANSI art that relied on an 80x25 fixed terminal with cursor positioning to create motion and animations do not convert using RetroTxt.
 
@@ -19,13 +19,13 @@ Fixing this would require a considerable amount of programming work for little r
 
 <a id="artefacts"></a>
 
-### Microsoft Windows line artefacts
+## Microsoft Windows line artefacts
 
 Microsoft Windows applies font hinting that causes line artefacts `████` with sequences of block and other elements.
 
 <a id="mime"></a>
 
-### MIME sniffing
+## MIME sniffing
 
 Browser [MIME sniffing](https://en.wikipedia.org/wiki/Content_sniffing) will often override RetroTxt, forcing text files to download rather than display in a tab.
 
