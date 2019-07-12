@@ -11,21 +11,27 @@ These are known unfixable problems due to restrictions with the browser or opera
 
 <a id="bbs"></a>
 
-### A lot of [Bulletin Board System](https://spectrum.ieee.org/tech-history/cyberspace/social-medias-dialup-ancestor-the-bulletin-board-system) era ANSI art that relied on an 80x25 fixed terminal with cursor positioning to create motion and animations do not convert using RetroTxt.
+### BBS era ANSI
+
+A lot of [Bulletin Board System](https://spectrum.ieee.org/tech-history/cyberspace/social-medias-dialup-ancestor-the-bulletin-board-system) era ANSI art that relied on an 80x25 fixed terminal with cursor positioning to create motion and animations do not convert using RetroTxt.
 
 Fixing this would require a considerable amount of programming work for little reward as it would be a massive hit to browser performance and most larger and complicated ANSI would probably never render as the browser would flag the tab as unresponsive.
 
 <a id="artefacts"></a>
 
-### Microsoft Windows applies font hinting that causes line artefacts `████` with sequences of block and other elements.
+### Microsoft Windows line artefacts
+
+Microsoft Windows applies font hinting that causes line artefacts `████` with sequences of block and other elements.
 
 <a id="mime"></a>
 
-### Browser [MIME sniffing](https://en.wikipedia.org/wiki/Content_sniffing) will often override RetroTxt, forcing text files to download rather than display in a tab.
+### MIME sniffing
 
-#### - Firefox will usually produce incorrect MIME sniffing results with the `http(s)://` protocol.
+Browser [MIME sniffing](https://en.wikipedia.org/wiki/Content_sniffing) will often override RetroTxt, forcing text files to download rather than display in a tab.
 
-#### - Chromium-based browsers can produce incorrect MIME sniffing results with the `file:///` protocol.
+##### - Firefox will usually produce incorrect MIME sniffing results with the `http(s)://` protocol.
+
+##### - Chromium-based browsers can produce incorrect MIME sniffing results with the `file:///` protocol.
 
 <a id="unsupported"></a>
 
