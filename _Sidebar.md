@@ -1,4 +1,4 @@
-### [What's new?](../blob/master/docs/changes.md)
+### [What's new?](../blob/master/md/changes.md)
 
 #### [**Chrome web store**](https://chrome.google.com/webstore/detail/retrotxt/gkjkgilckngllkopkogcaiojfajanahn)
 
