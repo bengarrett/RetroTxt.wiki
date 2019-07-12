@@ -27,7 +27,7 @@ Here is where RetroTxt comes in. It converts legacy text into modern HTML for yo
 # Information
 
 - [Technical specifications on supported formats](technical)
-- [Version changes](changes)
+- [Version changes](../blob/master/docs/changes.md)
 
 * [Privacy policy](privacy)
 * [License](https://choosealicense.com/licenses/lgpl-3.0/)
