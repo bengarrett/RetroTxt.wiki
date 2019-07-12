@@ -1,4 +1,4 @@
-# About
+# RetroTxt - About
 
 Despite the web built on text, the modern web is incapable of accurately displaying text written in legacy formats that have been in everyday use for decades.
 

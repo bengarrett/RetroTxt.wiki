@@ -1,6 +1,4 @@
-# RetroTxt
-
-# Options
+# RetroTxt - Options
 
 The Options dialogue lets you select a wide variety of font, colour and size combinations that RetroTxt will use when theming text in the browser. As well as several behaviour configurations, to automate the execution of RetroTxt when it encounters text files.
 
@@ -260,6 +258,6 @@ Firefox does not support the feature.
 
 ## API permissions granted
 
-A complete list of all the API features that RetroTxt has permission to access. Please read the [privacy policy](privacy.md) for the information obtained and why.
+A complete list of all the API features that RetroTxt has permission to access. Please read the [privacy policy](privacy) for the information obtained and why.
 
-## [Page and toolbar menus](menus.md)
+## [Page and toolbar menus](menus)

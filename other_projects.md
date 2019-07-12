@@ -1,6 +1,4 @@
-# RetroTxt
-
-# Similar projects
+# RetroTxt - Similar projects
 
 Many excellent programs that offer similar functionality that inspire RetroTxt.
 

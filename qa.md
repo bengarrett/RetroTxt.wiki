@@ -1,6 +1,4 @@
-# RetroTxt
-
-# Q.A.
+# RetroTxt - Q.A.
 
 To ask a question, report a bug or request a feature please feel free to [leave a new issue](https://github.com/bengarrett/RetroTxt/issues) on the GitHub repository or get in contact with [@bens_zone](https://twitter.com/bens_zone) on Twitter and [mail](mailto:code.by.ben@gmail.com).
 
@@ -41,7 +39,7 @@ Follow these instructions to make a web browser your default text file viewer in
 
 ## What are the text encodings supported?
 
-Please see [Technical Specifications on the supported text](technical.md).
+Please see [Technical Specifications on the supported text](technical).
 
 <a id="garbled"></a>
 
@@ -70,4 +68,4 @@ You could also try to manually switch the transcoding RetroTxt applies by right-
 - [Windows 1252](https://msdn.microsoft.com/en-us/goglobal/cc305145)
 - [Unicode](http://unicode-table.com/)
 
-## [Limitations and known issues](limitations.md)
+## [Limitations and known issues](limitations)

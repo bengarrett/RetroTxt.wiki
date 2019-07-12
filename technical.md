@@ -1,6 +1,4 @@
-# RetroTxt
-
-# Technical specifications on supported text
+# RetroTxt - Technical specifications on supported text
 
 - [Input code pages and text encoding](#input-cp)
 - [BBS colour codes](#input-bbs)

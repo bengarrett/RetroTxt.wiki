@@ -1,6 +1,4 @@
-# RetroTxt
-
-# Page and toolbar menus
+# RetroTxt - Page and toolbar menus
 
 - [Focus mode](#focus)
 - [Options](#options)
@@ -37,7 +35,7 @@ Focus mode toggles a readability style intended for the viewing of system logs a
 
 ## Options
 
-Launch the RetroTxt [Options dialogue](options.md).
+Launch the RetroTxt [Options dialogue](options).
 
 <a id="display"></a>
 
@@ -154,6 +152,6 @@ A non-selectable option that signifies that a custom or other colour pair choice
 
 ## Help
 
-Opens a new browser tab and loads the [documentation](https://github.com/bengarrett/RetroTxt/blob/master/docs/index.md) hosted on GitHub.
+Opens a new browser tab and loads the [documentation](Home) hosted on GitHub.
 
-## [Options menu](options.md)
+## [Options menu](options)

@@ -1,4 +1,4 @@
-# RetroTxt Privacy
+# RetroTxt - Privacy
 
 ## RetroTxt does not collect or transmit any data created by your web browser.
 

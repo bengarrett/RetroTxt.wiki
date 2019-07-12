@@ -1,6 +1,4 @@
-# RetroTxt
-
-# Source code
+# RetroTxt - Source code
 
 RetroTxt employs an [open sourced license](https://choosealicense.com/licenses/lgpl-3.0/) with the complete source code available on [GitHub](https://github.com/bengarrett/RetroTxt). This page instructs on how to use the source in both Chromium based and Firefox web browsers.
 
@@ -104,7 +102,7 @@ Open a new tab and type in the address of the extension.
 
 ![Font options selection](assets/sourcecode_chrome_loaded.png)
 
-RetroTxt should load. The [Options link](options.md) behind the **Details** button and allows you to configure RetroTxt styling and behaviour.
+RetroTxt should load. The [Options link](options) behind the **Details** button and allows you to configure RetroTxt styling and behaviour.
 
 <a id="firefox"></a>
 
