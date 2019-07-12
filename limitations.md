@@ -1,5 +1,3 @@
-# RetroTxt
-
 # Limitations and known issues
 
 These are known unfixable problems due to restrictions with the browser or operating system.
