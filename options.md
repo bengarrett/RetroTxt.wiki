@@ -137,12 +137,6 @@ Lets the host operating system or browser handle the font smoothing.
 
 ![Normal text render](assets/text_render_normal.png)
 
-### Smeared
-
-Due to font smoothing, many browsers display vertical line artefacts when showing block characters together. This option implements a `text-shadow` property in an attempt to correct this, but it also blurs alphanumeric characters to make them less readable.
-
-![Smeared text render](assets/text_render_smeared.png)
-
 ### Shadowed
 
 Apply a subtle shadow effect on each character.
