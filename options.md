@@ -15,14 +15,15 @@ Then click the Options button under the RetroTxt listing.
 - - [Colour pair](#pair)
 - - [Custom colour values](#custom)
 - - [Line height](#line-height)
-- - [Information header](#info-header)
 - - [Centre align text](#center-text)
 - - [ANSI 80 column wrap](#column-wrap)
 - - [ANSI iCE colors](#ice-colors)
+- - [Smear block characters](#smear-blocks)
 - - [DOS control glyphs](#dos-glyphs)
 - - [Background scanlines](#scanlines)
 - - [Text render](#text-render)
 - [Config](#config)
+- - [Information header](#info-header)
 - - [Apply RetroTxt to any text files hosted on these websites](#websites)
 - - [Apply RetroTxt to any local text files](#local)
 - - [Apply RetroTxt to any downloaded text files](#downloads)
@@ -90,6 +91,71 @@ values given can either be a **hex**, **RGB**, **HSL** or **keyword** value.
 Line height lets you add padding to each line of text. The amount of padding used is dependent on the size of the font.
 A **25%** line height would introduce padding 1/4 of the height of the font.
 A **1x** (100%) value would pad the same height as the font in use.
+
+<a id="ice-colors"></a>
+
+## ANSI iCE colors
+
+Default ANSI offers 16 static foreground colours, eight blinking foreground colours and eight background colours.
+
+The _iCE Color mode_ also called the _non-blink mode_, removes the eight blinking colours and replaces them with a new eight backgrounds to offer 16 static foreground and 16 background colours.
+
+<a id="smear-blocks"></a>
+
+## Smear block characters
+
+_This option is only revealed on the Windows operating system._
+
+Due to Windows font smoothing, browsers display vertical line artefacts when showing block characters in sequences. This option implements a `text-shadow: 1px` property to all block characters `◘░▒▓█▄▐▌▀■` in an attempt to correct this at the expense of additional memory usage.
+
+<a id="dos-glyphs"></a>
+
+## DOS control glyphs
+
+The PC/MS-DOS _Code Page 437_ is not entirely standards compliant as it uses C0 characters usually reserved for common formatting controls to display character glyphs.
+As such, these characters are never shown but enabling this option will reveal these glyphs in the text document.
+
+◘ <small>_= backspace_</small>
+○ <small>_= tab_</small>
+♪ <small>_= carriage return_</small>
+→ <small>_= end of file_</small>
+⌂ <small>_= delete_</small>
+
+<a id="scanlines"></a>
+
+## Background scanlines
+
+Apply a subtle scan line effect to the backdrop of the page. The result is more pronounced on light backgrounds and ignores the text.
+
+<a id="text-render"></a>
+
+## Text render
+
+### Normal
+
+Lets the host operating system or browser handle the font smoothing.
+
+![Normal text render](assets/text_render_normal.png)
+
+### Smeared
+
+Due to font smoothing, many browsers display vertical line artefacts when showing block characters together. This option implements a `text-shadow` property in an attempt to correct this, but it also blurs alphanumeric characters to make them less readable.
+
+![Smeared text render](assets/text_render_smeared.png)
+
+### Shadowed
+
+Apply a subtle shadow effect on each character.
+
+![Shadowed text render](assets/text_render_shadowed.png)
+
+<a id="config"></a>
+
+# Config
+
+![Execution behaviour checks](assets/options_execution_behavior.png)
+
+<a id="websites"></a>
 
 <a id="info-header"></a>
 
@@ -166,63 +232,6 @@ This toggle positions the text document from the left-top margin to the centre o
 Enabled by default, this enforces an 80 column (characters) width limit for all ANSI files, unless [SAUCE](http://www.acid.org/info/sauce/sauce.htm) width information exists.
 
 Legacy artworks often expect an 80x25 character terminal screen and don't include proper newline characters or positioning information.
-
-<a id="ice-colors"></a>
-
-## ANSI iCE colors
-
-Default ANSI offers 16 static foreground colours, eight blinking foreground colours and eight background colours.
-
-The _iCE Color mode_ also called the _non-blink mode_, removes the eight blinking colours and replaces them with a new eight backgrounds to offer 16 static foreground and 16 background colours.
-
-<a id="dos-glyphs"></a>
-
-## DOS control glyphs
-
-The PC/MS-DOS _Code Page 437_ is not entirely standards compliant as it uses C0 characters usually reserved for common formatting controls to display character glyphs.
-As such, these characters are never shown but enabling this option will reveal these glyphs in the text document.
-
-◘ <small>_= backspace_</small>
-○ <small>_= tab_</small>
-♪ <small>_= carriage return_</small>
-→ <small>_= end of file_</small>
-⌂ <small>_= delete_</small>
-
-<a id="scanlines"></a>
-
-## Background scanlines
-
-Apply a subtle scan line effect to the backdrop of the page. The result is more pronounced on light backgrounds and ignores the text.
-
-<a id="text-render"></a>
-
-## Text render
-
-### Normal
-
-Lets the host operating system or browser handle the font smoothing.
-
-![Normal text render](assets/text_render_normal.png)
-
-### Smeared
-
-Due to font smoothing, many browsers display vertical line artefacts when showing block characters together. This option implements a `text-shadow` property in an attempt to correct this, but it also blurs alphanumeric characters to make them less readable.
-
-![Smeared text render](assets/text_render_smeared.png)
-
-### Shadowed
-
-Apply a subtle shadow effect on each character.
-
-![Shadowed text render](assets/text_render_shadowed.png)
-
-<a id="config"></a>
-
-# Config
-
-![Execution behaviour checks](assets/options_execution_behavior.png)
-
-<a id="websites"></a>
 
 ## Apply RetroTxt to any text files hosted on these websites
 
