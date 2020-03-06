@@ -3,8 +3,7 @@
 RetroTxt employs an [open sourced license](https://choosealicense.com/licenses/lgpl-3.0/) with the complete source code available on [GitHub](https://github.com/bengarrett/RetroTxt). This page instructs on how to use the source in both Chromium based and Firefox web browsers.
 
 - [Download](#download)
-- [Install programming and build tools with NPM](#install-npm)
-- [NPM tools usage](#npm-tools)
+- [Install programming and build tools with Yarn](#install-yarn)
 - [Use on Chrome and Chromium](#chrome)
 - [Use on Firefox](#firefox)
 - [Use on Firefox Developer Edition](#firefox-dev)
@@ -12,7 +11,7 @@ RetroTxt employs an [open sourced license](https://choosealicense.com/licenses/l
 
 [Visual Studio Code](https://code.visualstudio.com) is used to create RetroTxt, and so it has some `.vscode` conveniences included in the package such as workspace settings and extension recommendations.
 
-There are also [Node.js](https://nodejs.org) with [NPM](https://www.npmjs.com) dependencies for the programming and build tools.
+There are also [Node.js](https://nodejs.org) with [yarn](https://yarnpkg.com/) dependencies for the programming and build tools.
 
 The source code is linted with [ESLint](https://eslint.org/) and stylised using [Prettier](https://prettier.io/), an opinionated formatter.
 
@@ -30,34 +29,19 @@ Or run the following [Git](https://git-scm.com/) command in a terminal.
 git clone https://github.com/bengarrett/RetroTxt.git
 ```
 
-<a id="install-npm"></a>
+<a id="install-yarn"></a>
 
-## Install programming and build tools with NPM
+## Install build dependencies with yarn
 
 ```sh
 cd RetroTxt
-npm install
+yarn
 ```
 
 If the installation of the tools is successful, this command should return the `web-ext` version number.
 
 ```sh
-npm run version
-```
-
-<a id="npm-tools"></a>
-
-## NPM tools usage
-
-### Create distribution packages in the `\web-ext-artifacts\` subdirectory for both Chromium and Firefox Gecko platforms.
-
-```sh
-npm run build-chrome
-```
-
-```sh
-cp manifest_firefox.json manifest.json
-npm run build-firefox
+yarn run web-ext --version
 ```
 
 ### Convert and compact a Truetype font into WOFF2 for use by RetroTxt.
@@ -65,7 +49,7 @@ npm run build-firefox
 _Windows users may need to edit `package.json` and update `"scripts": { "font": "woff2_compress.js.cmd" }`_
 
 ```sh
-npm run font fonts/monafont/mona.ttf mona.woff2
+yarn run font fonts/monafont/mona.ttf mona.woff2
 ```
 
 ### Run RetroTxt in **Firefox** with automatic extension reloading.
@@ -74,33 +58,35 @@ For this to work [Firefox needs to be installed](https://www.mozilla.org/en-US/f
 
 ```sh
 cp manifest_firefox.json manifest.json
-npm run firefox
+yarn run web-ext run
 ```
 
 ### Analyse the source code for any errors using Mozilla's web-ext lint tool.
 
 ```sh
 cp manifest_firefox.json manifest.json
-npm run lint
+yarn run web-ext lint
 ```
 
 <a id="chrome"></a>
 
-## Use on Chrome and Chromium
+## Use on Chrome, Edge, Brave and Chromium
 
-I suggest that you create a [new user profile](https://support.google.com/chrome/answer/2364824?co=GENIE.Platform%3DDesktop&hl=en) in Chrome to use and edit this WebExtension.
+I suggest that you create a [new user profile](https://support.google.com/chrome/answer/2364824?co=GENIE.Platform%3DDesktop&hl=en) for use and to edit the WebExtension.
 
 Open a new tab and type in the address of the extension.
 
-- Chrome/Chromium: `chrome://extensions`
-- Brave: `brave://extensions`
+- Chrome and Chromium: `chrome://extensions`
 - Edge: `edge://extensions`
+- Brave: `brave://extensions`
 
 1.  In the Extensions tab, toggle **Developer mode**
 1.  Click the **Load unpacked** button
 1.  Navigate to the local directory containing the RetroTxt source code and select OK
 
-![Font options selection](assets/sourcecode_chrome_loaded.png)
+![Chrome extensions developer mode](assets/sourcecode_chrome_loaded.png)
+
+![Edge extensions developer mode](assets/sourcecode_edge_loaded.png)
 
 RetroTxt should load. The [Options link](options) behind the **Details** button and allows you to configure RetroTxt styling and behaviour.
 
@@ -114,8 +100,8 @@ Mozilla's `web-ext` tool is the easiest method to bypass this with a [dedicated 
 
 1. [Install Node.js if needed](https://nodejs.org)
 1. `cd RetroTxt` into the cloned RetroTxt directory
-1. `npm install` to install web-ext and dependencies
-1. `npm run firefox` to load RetroTxt in Firefox with automatic extension reloading
+1. `yarn` to install web-ext and dependencies
+1. `yarn run web-ext run` to load RetroTxt in Firefox with automatic extension reloading
 
 ![web-ext run example](assets/web-ext_example.png)
 
@@ -152,7 +138,7 @@ These are the root directories and files that comprise of RetroTxt. With critica
 - `fonts` Original fonts with their documentation and licences.
 - - `/woff2` [Compressed TrueType/OpenType fonts](https://developer.mozilla.org/en-US/docs/Web/Guide/WOFF) used by RetroTxt.
 - `html` WebExtension HTML5 templates for the Options dialogue and the welcome load page.
-- `libs` JavaScript dependencies that cannot be installed using [NPM](https://www.npmjs.com/).
+- `libs` JavaScript dependencies that cannot be installed using [yarn](https://yarnpkg.com/).
 - - `/tippyjs` [A tooltip and popover provider](https://atomiks.github.io/tippyjs/) that is used by the welcome load page.
 - `md` Changes document in [GitHub Flavored Markdown](https://guides.github.com/features/mastering-markdown/) and README assets.
 - `scripts` WebExtension JavaScripts in ES6+ (ES2015) syntax.
@@ -170,6 +156,6 @@ These are the root directories and files that comprise of RetroTxt. With critica
 - `.eslintrc.js` [ESLint configuration file](https://eslint.org/docs/user-guide/configuring).
 - `.eslintignore` [ESLint ignore file](https://eslint.org/docs/user-guide/configuring#ignoring-files-and-directories).
 - `manifest.json` [WebExtension manifest file](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/manifest.json) containing read-only metadata and configuration options.
-- `package.json` [NPM configuration file](https://docs.npmjs.com/files/package.json).
-- `web-ext-chrome.js` [web-ext configuration file](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Getting_started_with_web-ext#Setting_option_defaults_in_a_configuration_file) for packaging a Chrome distribution package using `npm run build-chrome`.
+- `package.json` [NPM/yarn configuration file](https://docs.npmjs.com/files/package.json).
+- `web-ext-chrome.js` [web-ext configuration file](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Getting_started_with_web-ext#Setting_option_defaults_in_a_configuration_file) for packaging a Chrome distribution package.
 - `web-ext-config.js` web-ext configuration file for packaging a Firefox distribution and all other web-ext commands.
